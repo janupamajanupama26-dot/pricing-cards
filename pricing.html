@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaPlans | Choose Your Plan</title>
+    <link rel="stylesheet" href="pricing.css">
+</head>
+<body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <nav class="navbar">
+        <div class="logo">
+            nova<span>.</span>
+        </div>
+
+        <div class="nav-text">
+            Plans that grow with you
+        </div>
+
+        <a href="#pricing" class="nav-button">Explore Plans ↗</a>
+    </nav>
+    <section class="hero">
+
+        <div class="hero-tag">
+            <span class="tag-dot"></span>
+            SIMPLE PRICING. BIG POSSIBILITIES.
+        </div>
+
+        <h1>
+            Invest in your <span>next big thing.</span>
+        </h1>
+
+        <p class="hero-description">
+            Everything you need to turn your ideas into reality.
+            Choose your plan and start growing today.
+        </p>
+        <div class="billing-container">
+
+            <span class="billing-label active-label" id="monthlyLabel">
+                Monthly
+            </span>
+
+            <label class="billing-switch">
+                <input type="checkbox" id="billingToggle">
+                <span class="switch-slider"></span>
+            </label>
+
+            <span class="billing-label" id="yearlyLabel">
+                Yearly
+            </span>
+
+            <span class="discount-badge">SAVE 20%</span>
+
+        </div>
+
+    </section>
+
+    <section class="pricing-section" id="pricing">
+        <div class="pricing-card">
+
+            <div class="card-top">
+                <div class="plan-icon starter-icon">✦</div>
+                <span class="plan-label">STARTER</span>
+            </div>
+
+            <h2>Start small.</h2>
+
+            <p class="plan-description">
+                Everything you need to begin your journey.
+            </p>
+
+            <div class="price-area">
+                <span class="currency">₹</span>
+                <span class="price" data-monthly="199" data-yearly="1910">199</span>
+                <span class="price-period">/ month</span>
+            </div>
+
+            <p class="billing-note">Billed monthly</p>
+
+            <button class="plan-button outline-button" data-plan="Starter">
+                Get Started <span>→</span>
+            </button>
+
+            <div class="card-divider"></div>
+
+            <p class="feature-heading">WHAT'S INCLUDED</p>
+
+            <ul class="feature-list">
+                <li><span>✓</span> 5 Active Projects</li>
+                <li><span>✓</span> Basic Analytics</li>
+                <li><span>✓</span> 1 User Account</li>
+                <li><span>✓</span> Email Support</li>
+                <li class="unavailable"><span>×</span> Advanced Reports</li>
+                <li class="unavailable"><span>×</span> Priority Support</li>
+            </ul>
+
+            <div class="card-footer">
+                Perfect for getting started
+            </div>
+
+        </div>
+        <div class="pricing-card featured-card">
+
+            <div class="popular-badge">
+                ✦ MOST POPULAR
+            </div>
+
+            <div class="card-top">
+                <div class="plan-icon pro-icon">✧</div>
+                <span class="plan-label">PROFESSIONAL</span>
+            </div>
+
+            <h2>Grow faster.</h2>
+
+            <p class="plan-description">
+                Powerful tools for people ready to scale.
+            </p>
+
+            <div class="price-area">
+                <span class="currency">₹</span>
+                <span class="price" data-monthly="499" data-yearly="4790">499</span>
+                <span class="price-period">/ month</span>
+            </div>
+
+            <p class="billing-note">Billed monthly</p>
+
+            <button class="plan-button featured-button" data-plan="Professional">
+                Choose Professional <span>→</span>
+            </button>
+
+            <div class="card-divider"></div>
+
+            <p class="feature-heading">EVERYTHING IN STARTER, PLUS</p>
+
+            <ul class="feature-list">
+                <li><span>✓</span> 20 Active Projects</li>
+                <li><span>✓</span> Advanced Analytics</li>
+                <li><span>✓</span> 5 User Accounts</li>
+                <li><span>✓</span> Priority Support</li>
+                <li><span>✓</span> Advanced Reports</li>
+                <li><span>✓</span> Custom Dashboard</li>
+            </ul>
+
+            <div class="card-footer">
+                The perfect balance of power and value
+            </div>
+
+        </div>
+        <div class="pricing-card">
+
+            <div class="card-top">
+                <div class="plan-icon enterprise-icon">◇</div>
+                <span class="plan-label">ENTERPRISE</span>
+            </div>
+
+            <h2>Go limitless.</h2>
+
+            <p class="plan-description">
+                Complete flexibility for ambitious teams.
+            </p>
+
+            <div class="price-area">
+                <span class="currency">₹</span>
+                <span class="price" data-monthly="999" data-yearly="9590">999</span>
+                <span class="price-period">/ month</span>
+            </div>
+
+            <p class="billing-note">Billed monthly</p>
+
+            <button class="plan-button outline-button" data-plan="Enterprise">
+                Go Enterprise <span>→</span>
+            </button>
+
+            <div class="card-divider"></div>
+
+            <p class="feature-heading">EVERYTHING IN PRO, PLUS</p>
+
+            <ul class="feature-list">
+                <li><span>✓</span> Unlimited Projects</li>
+                <li><span>✓</span> Unlimited Users</li>
+                <li><span>✓</span> 24/7 Dedicated Support</li>
+                <li><span>✓</span> Custom Integrations</li>
+                <li><span>✓</span> Advanced Security</li>
+                <li><span>✓</span> Personal Assistance</li>
+            </ul>
+
+            <div class="card-footer">
+                Built for big ambitions
+            </div>
+
+        </div>
+
+    </section>
+    <section class="bottom-section">
+        <h2>Not sure which plan is right for you?</h2>
+        <p>Start with what you need. Upgrade whenever you're ready.</p>
+    </section>
+    <div class="selection-message" id="selectionMessage" aria-live="polite"></div>
+
+    <footer>
+        <div class="footer-logo">nova<span>.</span></div>
+        <p>Designed for growth. Built for possibilities.</p>
+        <p class="copyright">© 2026 NovaPlans. All rights reserved.</p>
+    </footer>
+
+    <script src="pricing.js"></script>
+
+</body>
+</html>
